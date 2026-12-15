@@ -1,0 +1,2 @@
+area basis km2: {'CONUS': 8096534, 'Alaska': 1724364, 'Hawaii': 28412, 'All U.S.': 9849309}
+raw covered km2 (unmasked): {'Verizon': 6008698, 'AT&T': 5747690, 'T-Mobile': 4513043}

@@ -1,0 +1,12 @@
+# Large coverage data kept out of git
+# Raw FCC BDC downloads (~12.3 GB): re-download with fetch_fcc_data.py (see fcc_manifest.csv)
+fcc_data/
+# Extracted per-operator res-9 H3 hexagon caches (~1.2 GB): archived on Zenodo (see README.md)
+cache/
+# Python virtual environment
+.venv/
+# Python / editor clutter
+__pycache__/
+*.pyc
+*.part
+.DS_Store
