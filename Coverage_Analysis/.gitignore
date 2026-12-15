@@ -1,11 +1,18 @@
-# Large coverage data kept out of git
-# Raw FCC BDC downloads (~12.3 GB): re-download with fetch_fcc_data.py (see fcc_manifest.csv)
-fcc_data/
-# Extracted per-operator res-9 H3 hexagon caches (~1.2 GB): archived on Zenodo (see README.md)
+# --- Published data (downloaded, never committed) ---
+# Per-operator res-9 H3 hexagon caches (~1.2 GB): archived on Zenodo,
+# DOI 10.5281/zenodo.25216958 -- fetch with fetch_caches.py (see README.md)
 cache/
-# Python virtual environment
+
+# --- Not part of this repo (Option B / Zenodo caches only) ---
+# Raw FCC BDC GeoPackages (~12.3 GB) and the raw-data path's scripts/manifest.
+fcc_data/
+fetch_fcc_data.py
+fcc_manifest.csv
+reduce_cache.py
+cache_reduced/
+
+# --- Python / editor clutter ---
 .venv/
-# Python / editor clutter
 __pycache__/
 *.pyc
 *.part

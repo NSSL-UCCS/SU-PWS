@@ -1,0 +1,132 @@
+
+=== land_greatlakes: started 2026-12-15 10:49:21 ===
+  /home/lab/PWS_Alert_Experiments/Tamarin_Verification/SU-PWS/Coverage_Analysis/.venv/bin/python -u conus_coverage.py --out out/land_greatlakes --cache cache --op 'Verizon=fcc_data/verizon/*.zip' --op 'AT&T=fcc_data/att/*.zip' --op 'T-Mobile=fcc_data/tmobile/*.zip' --states /home/lab/PWS_Alert_Experiments/Tamarin_Verification/SU-PWS/Coverage_Analysis/us_territory_land_greatlakes.gpkg
+10:49:21 Verizon: no FCC files at fcc_data/verizon/*.zip; using cache cache/Verizon_51.npy
+10:49:21 AT&T: no FCC files at fcc_data/att/*.zip; using cache cache/ATT_51.npy
+10:49:21 T-Mobile: no FCC files at fcc_data/tmobile/*.zip; using cache cache/TMobile_50.npy
+10:49:23 territory mask loaded from us_territory_land_greatlakes.gpkg: CONUS 7,960,726 km2, Alaska 1,520,595 km2, Hawaii 16,724 km2
+10:49:23 base cell   6.0: 30,886 hexes
+10:49:24 base cell   6.1: 576,483 hexes
+10:49:24 base cell   6.3: 842 hexes
+10:49:24 base cell   6.5: 163,324 hexes
+10:49:24 base cell   9.2: 52,306 hexes
+10:49:25 base cell   9.3: 383,564 hexes
+10:49:25 base cell   9.6: 82,649 hexes
+10:49:25 base cell  14.4: 40,525 hexes
+10:49:40 base cell  19.0: 5,564,597 hexes
+10:49:52 base cell  19.1: 5,501,989 hexes
+10:50:02 base cell  19.2: 4,194,346 hexes
+10:50:15 base cell  19.3: 5,531,149 hexes
+10:50:17 base cell  19.4: 1,076,286 hexes
+10:50:24 base cell  19.5: 3,390,170 hexes
+10:50:31 base cell  19.6: 3,032,952 hexes
+10:50:34 base cell  20.0: 1,497,885 hexes
+10:50:42 base cell  20.2: 3,465,539 hexes
+10:50:44 base cell  20.3: 1,104,495 hexes
+10:50:44 base cell  20.4: 45,485 hexes
+10:50:53 base cell  20.6: 3,848,017 hexes
+10:50:55 base cell  21.0: 1,127,374 hexes
+10:51:06 base cell  21.2: 4,771,742 hexes
+10:51:08 base cell  21.3: 982,568 hexes
+10:51:08 base cell  21.4: 292,048 hexes
+10:51:10 base cell  21.6: 959,391 hexes
+10:51:11 base cell  34.0: 390,711 hexes
+10:51:18 base cell  34.1: 3,676,411 hexes
+10:51:19 base cell  34.2: 576,237 hexes
+10:51:30 base cell  34.3: 4,703,252 hexes
+10:51:30 base cell  35.1: 50,351 hexes
+10:51:30 base cell  36.1: 127,639 hexes
+10:51:35 base cell  36.2: 2,308,814 hexes
+10:51:42 base cell  36.3: 3,233,107 hexes
+10:51:43 base cell  46.4: 127,418 hexes
+10:51:43 covered area dropped as water (km^2): CONUS 114,125, Alaska 17,465, Hawaii 7,949
+                             CONUS             Alaska          Hawaii           All U.S.        
+                               km2       %        km2       %     km2       %        km2       %
+Verizon (total)          5,824,478   73.17     37,774    2.48  12,774   76.38  5,875,026   61.86
+AT&T (total)             5,668,326   71.20     59,048    3.88  10,549   63.08  5,737,923   60.41
+T-Mobile (total)         4,500,671   56.54          0    0.00   7,241   43.30  4,507,911   47.46
+All three                3,900,817   49.00          0    0.00   6,460   38.62  3,907,277   41.14
+Verizon + AT&T           1,090,000   13.69     27,099    1.78   3,085   18.45  1,120,184   11.79
+Verizon + T-Mobile         252,560    3.17          0    0.00     589    3.52    253,149    2.67
+AT&T + T-Mobile            261,731    3.29          0    0.00     159    0.95    261,890    2.76
+Verizon only               581,101    7.30     10,676    0.70   2,640   15.78    594,416    6.26
+AT&T only                  415,777    5.22     31,949    2.10     846    5.06    448,572    4.72
+T-Mobile only               85,562    1.07          0    0.00      33    0.20     85,596    0.90
+SU-PWS union             6,587,549   82.75     69,723    4.59  13,811   82.58  6,671,084   70.24
+No terrestrial coverage  1,373,177   17.25  1,450,872   95.41   2,913   17.42  2,826,961   29.76
+Total area (basis)       7,960,726  100.00  1,520,595  100.00  16,724  100.00  9,498,045  100.00
+Gain pp                               9.59               0.70            6.20               8.38
+check: union = sum of the 7 combinations; operator total = its 4 combinations; % = km2 / total area
+raw covered area before masking (compare with FCC Provider Summary area_stationary):
+  Verizon: 6,008,698 km2
+  AT&T: 5,747,690 km2
+  T-Mobile: 4,513,043 km2
+10:51:46 wrote out/land_greatlakes
+=== land_greatlakes: EXIT 0  |  2.4 min  |  peak RSS 1758 MB  |  out/land_greatlakes/ ===
+
+=== census_total: started 2026-12-15 10:51:47 ===
+  /home/lab/PWS_Alert_Experiments/Tamarin_Verification/SU-PWS/Coverage_Analysis/.venv/bin/python -u conus_coverage.py --out out/census_total --cache cache --op 'Verizon=fcc_data/verizon/*.zip' --op 'AT&T=fcc_data/att/*.zip' --op 'T-Mobile=fcc_data/tmobile/*.zip' --states /home/lab/PWS_Alert_Experiments/Tamarin_Verification/SU-PWS/Coverage_Analysis/us_territory_census_total.gpkg
+10:51:47 Verizon: no FCC files at fcc_data/verizon/*.zip; using cache cache/Verizon_51.npy
+10:51:47 AT&T: no FCC files at fcc_data/att/*.zip; using cache cache/ATT_51.npy
+10:51:47 T-Mobile: no FCC files at fcc_data/tmobile/*.zip; using cache cache/TMobile_50.npy
+10:51:50 territory mask loaded from us_territory_census_total.gpkg: CONUS 8,096,534 km2, Alaska 1,724,364 km2, Hawaii 28,412 km2
+10:51:50 base cell   6.0: 30,886 hexes
+10:51:51 base cell   6.1: 576,483 hexes
+10:51:51 base cell   6.3: 842 hexes
+10:51:51 base cell   6.5: 163,324 hexes
+10:51:51 base cell   9.2: 52,306 hexes
+10:51:52 base cell   9.3: 383,564 hexes
+10:51:52 base cell   9.6: 82,649 hexes
+10:51:52 base cell  14.4: 40,525 hexes
+10:52:06 base cell  19.0: 5,564,597 hexes
+10:52:19 base cell  19.1: 5,501,989 hexes
+10:52:29 base cell  19.2: 4,194,346 hexes
+10:52:42 base cell  19.3: 5,531,149 hexes
+10:52:44 base cell  19.4: 1,076,286 hexes
+10:52:51 base cell  19.5: 3,390,170 hexes
+10:52:58 base cell  19.6: 3,032,952 hexes
+10:53:01 base cell  20.0: 1,497,885 hexes
+10:53:09 base cell  20.2: 3,465,539 hexes
+10:53:11 base cell  20.3: 1,104,495 hexes
+10:53:11 base cell  20.4: 45,485 hexes
+10:53:20 base cell  20.6: 3,848,017 hexes
+10:53:22 base cell  21.0: 1,127,374 hexes
+10:53:33 base cell  21.2: 4,771,742 hexes
+10:53:35 base cell  21.3: 982,568 hexes
+10:53:35 base cell  21.4: 292,048 hexes
+10:53:37 base cell  21.6: 959,391 hexes
+10:53:38 base cell  34.0: 390,711 hexes
+10:53:46 base cell  34.1: 3,676,411 hexes
+10:53:47 base cell  34.2: 576,237 hexes
+10:53:57 base cell  34.3: 4,703,252 hexes
+10:53:57 base cell  35.1: 50,351 hexes
+10:53:57 base cell  36.1: 127,639 hexes
+10:54:02 base cell  36.2: 2,308,814 hexes
+10:54:09 base cell  36.3: 3,233,107 hexes
+10:54:09 base cell  46.4: 127,418 hexes
+10:54:09 covered area dropped as water (km^2): CONUS 1,170, Alaska 14, Hawaii 153
+                             CONUS             Alaska          Hawaii           All U.S.        
+                               km2       %        km2       %     km2       %        km2       %
+Verizon (total)          5,937,125   73.33     49,759    2.89  20,564   72.38  6,007,447   60.99
+AT&T (total)             5,671,642   70.05     65,105    3.78  10,647   37.47  5,747,394   58.35
+T-Mobile (total)         4,505,520   55.65          0    0.00   7,327   25.79  4,512,848   45.82
+All three                3,903,634   48.21          0    0.00   6,540   23.02  3,910,174   39.70
+Verizon + AT&T           1,090,256   13.47     27,690    1.61   3,097   10.90  1,121,042   11.38
+Verizon + T-Mobile         254,373    3.14          0    0.00     592    2.08    254,965    2.59
+AT&T + T-Mobile            261,887    3.23          0    0.00     161    0.57    262,048    2.66
+Verizon only               688,862    8.51     22,070    1.28  10,335   36.38    721,266    7.32
+AT&T only                  415,866    5.14     37,415    2.17     849    2.99    454,130    4.61
+T-Mobile only               85,626    1.06          0    0.00      34    0.12     85,660    0.87
+SU-PWS union             6,700,504   82.76     87,174    5.06  21,608   76.05  6,809,286   69.13
+No terrestrial coverage  1,396,030   17.24  1,637,190   94.94   6,804   23.95  3,040,024   30.87
+Total area (basis)       8,096,534  100.00  1,724,364  100.00  28,412  100.00  9,849,309  100.00
+Gain pp                               9.43               1.28            3.68               8.14
+check: union = sum of the 7 combinations; operator total = its 4 combinations; % = km2 / total area
+raw covered area before masking (compare with FCC Provider Summary area_stationary):
+  Verizon: 6,008,698 km2
+  AT&T: 5,747,690 km2
+  T-Mobile: 4,513,043 km2
+10:54:15 wrote out/census_total
+=== census_total: EXIT 0  |  2.5 min  |  peak RSS 1722 MB  |  out/census_total/ ===
+
+all finished 2026-12-15 10:54:16; outputs in /home/lab/PWS_Alert_Experiments/Tamarin_Verification/SU-PWS/Coverage_Analysis/out/
